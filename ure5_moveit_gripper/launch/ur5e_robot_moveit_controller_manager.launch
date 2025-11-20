@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- MoveIt controller manager: use simple controller manager and load controllers.yaml -->
+
+  <!-- Load the MoveIt controllers configuration -->
+  <rosparam
+      file="$(find ure5_moveit_gripper)/config/ros_controllers.yaml"
+      command="load" />
+
+  <!-- Tell MoveIt which controller manager to use -->
+  <param
+      name="moveit_controller_manager"
+      value="moveit_simple_controller_manager/MoveItSimpleControllerManager" />
+</launch>

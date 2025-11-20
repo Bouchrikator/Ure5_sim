@@ -1,0 +1,11 @@
+moveit_setup_assistant_config:
+  URDF:
+    package: ure5
+    relative_path: urdf/ure5_gripper.xacro
+    xacro_args: ""
+  SRDF:
+    relative_path: config/ur5e_robot.srdf
+  CONFIG:
+    author_name: boucherika
+    author_email: boucherika.med.abdelmalek@gmail.com
+    generated_timestamp: 1763557723
